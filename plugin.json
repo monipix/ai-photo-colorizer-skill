@@ -1,0 +1,18 @@
+{
+  "name": "monipix-colorize-photo",
+  "displayName": "Monipix: Colorize Photo",
+  "version": "1.0.0",
+  "description": "Colorize black-and-white and vintage sepia photos with era palette presets, color intensity control, and custom color notes on Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-photo-colorizer-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Colorize this black-and-white family portrait with natural daylight tones and balanced intensity",
+    "Restore this 1940s vintage street photo using the 1940s_kodachrome preset with red brick walls",
+    "Quote colorizing this sepia photo in 1960s_warm style before charging any credits"
+  ]
+}
