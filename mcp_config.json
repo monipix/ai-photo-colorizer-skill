@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://colorize-photo.plugins.monipix.com/mcp"
+    }
+  }
+}
